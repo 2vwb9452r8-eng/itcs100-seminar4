@@ -1,0 +1,8 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222;background:#f6f3ee;line-height:1.6}
+header{background:#2b4c7e;color:#fff;padding:24px 20px;text-align:center}
+nav a{color:#fff;margin:0 14px;text-decoration:none;font-weight:bold}
+nav a:hover{text-decoration:underline}
+main{max-width:760px;margin:24px auto;padding:0 20px}
+h2{color:#2b4c7e;border-bottom:2px solid #c9a227;padding-bottom:4px}
+img{max-width:100%;height:auto;border-radius:8px}
+footer{text-align:center;color:#666;font-size:14px;padding:20px}
